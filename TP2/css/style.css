@@ -1,0 +1,143 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8fafc;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #334155;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 15px 0;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+p {
+    margin: 10px 0;
+}
+
+
+nav {
+    background: #1e293b;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #f8fafc;
+    padding: 10px 25px;
+    text-decoration: none;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #334155;
+    color: #38bdf8; 
+}
+
+footer {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: 40px auto; 
+    padding: 0 20px;
+}
+
+.banner {
+    background: linear-gradient(135deg, #0ea5e9, #6366f1);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.titulosec {
+    text-decoration: none;
+    display: inline-block;
+    border-bottom: 3px solid #0ea5e9;
+    padding-bottom: 5px;
+}
+
+.parrafo1 {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #475569;
+}
+
+#centrarImagen {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+#centrarImagen img {
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+.contenedorPrincipal {
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    flex-wrap: wrap; 
+    background-color: white;
+}
+
+.caja {
+    width: 150px;
+    height: 150px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.caja:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+}
+
+#cajaAzul {
+    background: #3b82f6;
+    position: relative;
+}
+
+#cajaAmarilla {
+    background: #eab308;
+    color: #451a03;
+}
+
+#cajaRoja {
+    background: #ef4444;
+}
